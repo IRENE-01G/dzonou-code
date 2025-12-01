@@ -1,0 +1,8 @@
+body{
+    background: rgba(54, 224, 11, 0.95);
+}
+p{
+    background-color: azure;
+    justify-content: end;
+    padding-left: 0cm;
+}
